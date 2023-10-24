@@ -1,4 +1,4 @@
-🏎️ **Let's talk about how this small car is controlled using Arduino!** 🏎️
+### 🏎️ **Let's talk about how this small car is controlled using Arduino!** 🏎️
 
 1. **Including the Car Control Library**
     ```cpp
